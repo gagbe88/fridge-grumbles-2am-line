@@ -1,6 +1,6 @@
 import os
 
-LINE = "There is a container in the back with no date on it and a smell that has started making decisions."
+LINE = "There is a container in the back with no date on it and a smell that has started making decisions without me."
 
 
 def main() -> None:
